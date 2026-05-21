@@ -1,0 +1,37 @@
+ 2. moda.html
+HTML
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Moda y Tendencias</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    a { color: #0066cc; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <h1>Moda: arte y cultura en movimiento</h1>
+  <p>
+    La moda trasciende la ropa para convertirse en un fenómeno cultural. 
+    Es arte, es historia, es innovación. Cada temporada trae nuevos colores, 
+    siluetas y materiales que marcan el rumbo de la industria y del estilo personal.
+  </p>
+
+  <h2>Tendencias actuales</h2>
+  <ul>
+    <li>Sostenibilidad y moda ética</li>
+    <li>Estética “quiet luxury”</li>
+    <li>Colores vibrantes y estampados</li>
+    <li>Moda de género fluido</li>
+  </ul>
+
+  <p>
+    <a href="ropa.html">Ir a la página sobre Ropa</a>
+  </p>
+
+</body>
+</html>
